@@ -104,6 +104,10 @@ python experiments/analyze.py && python experiments/analyze.py --round2 && pytho
 
 The exploration sweeps on seeds 1-10 (`sweep_main.csv`, `sweep_frontier.csv`, `sweep_replicas.csv`) and the earlier v2-v4 runs are kept in `results/`. `check_v5.py` shows that every policy whose weights did not change gives identical results in the v5 reruns. Intervals in `results/summary*.json` are 95% and clustered by seed. The Alibaba application files are not included: `experiments/alibaba_extract.py` rebuilds them from the public trace.
 
+## Contributing
+
+Contributions are welcome: bug reports, results from your own system, and pull requests. See [CONTRIBUTING.md](CONTRIBUTING.md) and the issues labelled [`good first issue`](https://github.com/prawalpokharel/cloudsimplus-cei/labels/good%20first%20issue). I review pull requests within a few days.
+
 ## Licence
 
 GPL-3.0-or-later, the same as CloudSim Plus. If you use CloudSim Plus in research, cite M. C. Silva Filho, R. L. Oliveira, C. C. Monteiro, P. R. M. Inácio and M. M. Freire, "CloudSim Plus: a Cloud Computing Simulation Framework Pursuing Software Engineering Principles for Improved Modularity, Extensibility and Correctness", IFIP/IEEE IM 2017.
